@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Day</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="stars" id="stars"></div>
+    <div class="moon"></div>
+
+    <main class="container" id="page1">
+
+        <div class="small-title">✦ A LITTLE SURPRISE ✦</div>
+
+        <h1>
+            بعضی روزها<br>
+            <span>متفاوت‌تر از بقیه‌اند...</span>
+        </h1>
+
+        <p class="description">
+            و امروز یکی از همان روزهاست.
+            <br>
+            یک سورپرایز کوچک برای تو آماده شده...
+        </p>
+
+        <button id="startBtn">
+            شروع سورپرایز ✦
+        </button>
+
+        <div class="footer">MADE WITH A LITTLE MAGIC</div>
+
+    </main>
+
+
+    <!-- صفحه پاکت نامه -->
+
+    <main class="container hidden" id="page2">
+
+        <div class="small-title">A MESSAGE FOR YOU</div>
+
+        <h2>یک نامه کوچک برای تو...</h2>
+
+        <p class="description">
+            روی پاکت کلیک کن تا باز بشه.
+        </p>
+
+        <div class="envelope" id="envelope">
+
+            <div class="letter" id="letter">
+                <div class="letter-content">
+                    <span class="letter-title">A LITTLE NOTE</span>
+
+                    <p>
+                        شاید امروز فقط یک روز دیگه
+                        توی تقویم باشه،
+                        اما بهونه خوبیه برای آرزو کردن
+                        اتفاق‌های قشنگ برای تو.
+                    </p>
+
+                    <p>
+                        امیدوارم روزهای پیش روت
+                        پر از لبخند، آرامش و تجربه‌های
+                        دوست‌داشتنی باشن.
+                    </p>
+
+                    <span class="letter-end">
+                        با بهترین آرزوها ✨
+                    </span>
+                </div>
+            </div>
+
+            <div class="envelope-back"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+
+            <div class="seal">✦</div>
+
+        </div>
+
+        <button id="nextBtn" class="hidden">
+            ادامه سورپرایز
+            ✦
+        </button>
+
+    </main>
+
+
+    <!-- صفحه سوم: جعبه آرزوها -->
+
+    <main class="container hidden" id="page3">
+
+        <div class="small-title">THREE LITTLE WISHES</div>
+
+        <h2>سه آرزوی کوچک برای تو...</h2>
+
+        <p class="description">
+            هر کدوم یه پیام کوچیک دارن.
+            <br>
+            هر سه رو باز کن تا سورپرایز بعدی رو ببینی!
+        </p>
+
+        <div class="gift-container">
+
+            <div class="gift-item">
+                <div class="gift-box" data-gift="0">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow">✦</div>
+                </div>
+                <span>آرزوی اول</span>
+            </div>
+
+            <div class="gift-item">
+                <div class="gift-box" data-gift="1">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow">✦</div>
+                </div>
+                <span>آرزوی دوم</span>
+            </div>
+
+            <div class="gift-item">
+                <div class="gift-box" data-gift="2">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow">✦</div>
+                </div>
+                <span>آرزوی سوم</span>
+            </div>
+
+        </div>
+
+        <div id="wishMessage" class="wish-message hidden">
+            <div class="wish-icon">✧</div>
+            <p id="wishText"></p>
+            <button id="closeWish">چه آرزوی قشنگی!</button>
+        </div>
+
+        <p id="giftCounter" class="gift-counter">
+            ۰ از ۳ هدیه باز شده
+        </p>
+
+        <button id="birthdayBtn" class="hidden">
+            بریم برای سورپرایز بعدی ✦
+        </button>
+
+    </main>
+
+
+
+    <!-- صفحه چهارم: تبریک تولد -->
+
+    <main class="container hidden" id="page4">
+
+        <div class="small-title">HAPPY BIRTHDAY</div>
+
+        <h2 class="birthday-heading">
+            تولدت مبارک! 🎉
+        </h2>
+
+        <p class="description">
+            امروز روز توئه؛
+            پس امیدوارم به قشنگی لبخندت بگذره.
+        </p>
+
+        <!-- کیک تولد -->
+
+        <div class="cake-area">
+
+            <div class="candles">
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+            </div>
+
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+
+            <div class="cake-plate"></div>
+
+        </div>
+
+        <p class="blow-text" id="blowText">
+            حالا وقتشه آرزو کنی...
+        </p>
+
+        <button id="blowBtn">
+            فوت کردن شمع‌ها 🕯
+        </button>
+
+        <div id="birthdayMessage" class="birthday-message hidden">
+
+            <h3>یک سال جدید، کلی اتفاق تازه...</h3>
+
+            <p>
+                تولدت مبارک!
+
+                امیدوارم سال جدید زندگیت پر از آرامش،
+                موفقیت، تجربه‌های تازه و اتفاق‌های
+                غیرمنتظره و قشنگ باشه.
+
+                امیدوارم همیشه برای رسیدن به چیزهایی
+                که دوستشون داری انگیزه داشته باشی
+                و کلی لحظه خوب پیش روت باشه.
+
+                خوشحالم که فرصت آشنایی باهات پیش اومده.
+
+                <br><br>
+
+                بهترین‌ها رو برات آرزو می‌کنم. ✨
+            </p>
+
+            <button id="ticketBtn">
+                یک سورپرایز دیگه مونده... 🎸
+            </button>
+
+        </div>
+
+        <div id="confetti"></div>
+
+    </main>
+
+
+    <!-- صفحه پنجم: بلیت کنسرت -->
+
+    <main class="container hidden" id="page5">
+
+        <div class="small-title">YOUR SPECIAL INVITATION</div>
+
+        <h2>یک اجرای کوچیک، فقط برای تو...</h2>
+
+        <p class="description">
+            برای ورود به این اجرای اختصاصی،
+            بلیت خودت رو دریافت کن!
+        </p>
+
+        <div class="ticket">
+
+            <div class="ticket-main">
+
+                <div class="ticket-brand">
+                    ✦ THE BIRTHDAY SESSION
+                </div>
+
+                <h2 class="ticket-title">
+                    A Little<br>Birthday Concert
+                </h2>
+
+                <div class="ticket-line"></div>
+
+                <div class="ticket-info">
+
+                    <div>
+                        <span>مهمان ویژه</span>
+                        <strong>M</strong>
+                    </div>
+
+                    <div>
+                        <span>اجراکننده</span>
+                        <strong>K</strong>
+                    </div>
+
+                    <div>
+                        <span>مناسبت</span>
+                        <strong>Birthday Special</strong>
+                    </div>
+
+                    <div>
+                        <span>جایگاه</span>
+                        <strong>VIP</strong>
+                    </div>
+
+                </div>
+
+                <div class="ticket-bottom">
+                    <span>NO. 001</span>
+                    <span>ADMIT ONE ✦</span>
+                </div>
+
+            </div>
+
+            <div class="ticket-side">
+
+                <div class="guitar-icon">🎸</div>
+
+                <div class="ticket-side-text">
+                    SPECIAL<br>PERFORMANCE
+                </div>
+
+                <div class="barcode">
+                    || ||| || |||| ||| ||
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="ticket-note">
+            این بلیت فقط برای یک نفر صادر شده!
+        </p>
+
+        <button id="enterConcert">
+            ورود به اجرای اختصاصی 🎸
+        </button>
+
+    </main>
+
+
+    <!-- صفحه ششم: اجرای گیتار -->
+
+    <main class="container hidden" id="page6">
+
+        <div class="small-title">JUST FOR YOU</div>
+
+        <h2 class="concert-heading">
+            این اجرا تقدیم به تو...
+        </h2>
+
+        <div class="concert-icon">🎸</div>
+
+        <p class="description">
+            این اجرای کوچیک رو به مناسبت روز تولدت آماده کردم.
+            <br>
+            امیدوارم دوستش داشته باشی.
+        </p>
+
+        <div class="music-player">
+
+            <div class="music-cover">
+                ♪
+            </div>
+
+            <h3>A Birthday Melody</h3>
+
+            <p>YOUR SPECIAL PERFORMANCE</p>
+
+            <video id="guitarVideo" controls playsinline preload="metadata">
+                <source src="assets/vid/B-g.mp4" type="video/mp4">
+                مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+            </video>
+        </div>
+
+        <p class="concert-footer">
+            یک روز خاص، یک ملودی کوچک، یک خاطره قشنگ ✨
+        </p>
+
+    </main>
+
+
+    <!-- صفحه پایانی -->
+
+
+    <main class="container hidden" id="page7">
+
+        <div class="small-title">A MEMORY TO KEEP</div>
+
+        <div class="final-glow">✦</div>
+
+        <h2 class="final-title">
+            بعضی لحظه‌ها...
+        </h2>
+
+        <p class="final-message">
+            شاید کوتاه باشن،
+            <br>
+            اما می‌تونن برای همیشه قشنگ بمونن.
+        </p>
+
+        <div class="final-divider"></div>
+
+        <p class="final-description">
+            امیدوارم این سورپرایز کوچیک
+            تونسته باشه لبخندی روی لبت بیاره.
+
+            <br><br>
+
+            این ملودی تقدیم به روز خاص تو،
+            و آرزوهایی که امیدوارم یکی‌یکی بهشون برسی.
+
+            <br><br>
+
+            دوباره تولدت مبارک! 🤍
+        </p>
+
+        <div class="final-signature">
+            MADE WITH A LITTLE MUSIC & CARE
+        </div>
+
+        <button id="replayBtn">
+            <span>↻</span>
+            شنیدن دوباره اجرا
+        </button>
+
+        <div class="final-bottom">
+            THE END · BUT A BEAUTIFUL MEMORY
+        </div>
+
+
+        <div class="secret-section">
+
+            <button id="secretBtn">
+                ✉ یک پیام دیگه هم هست...
+            </button>
+
+            <div id="secretMessage" class="secret-message hidden">
+
+                <div class="secret-icon">♡</div>
+
+                <h3>یه حرف کوچیک...</h3>
+
+                <p>
+                    شاید هنوز خیلی وقته که همدیگه رو نمی‌شناسیم،
+                    اما به نظرم بعضی آشنایی‌ها
+                    ارزش این رو دارن که با یک اتفاق قشنگ شروع بشن.
+
+                    امیدوارم این روز برات پر از لبخند و خاطره‌های خوب باشه.🤍
+                </p>
+
+
+<div class="secret-signature">
+    WITH A LITTLE WISH
+</div>
+
+<!-- بخش لبخند -->
+
+<div class="smile-section">
+
+    <button id="smileBtn">
+        یک لبخند برام داری؟ 😊
+    </button>
+
+    <div id="smileResult" class="hidden">
+
+        <div class="big-smile">☺</div>
+
+        <p>
+            همین لبخند کافیه تا این سورپرایز
+            ارزشش رو داشته باشه! ✨
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+</main>
+
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
